@@ -1,0 +1,191 @@
+{
+ "version": 1,
+ "note": "节奏地牢立绘。illust = 插画版（原图降采样），pixel = 像素版（128 逻辑高/24 色/增强对比/3x 放大）",
+ "approvedAt": "2026-12-05",
+ "slots": [
+  {
+   "key": "player",
+   "label": "玩家（主角）",
+   "group": "玩家",
+   "cand": 17,
+   "illust": "images/rhythm/illust/player.webp",
+   "pixel": "images/rhythm/pixel/player.webp"
+  },
+  {
+   "key": "top",
+   "label": "首页顶部",
+   "group": "首页",
+   "cand": 1,
+   "illust": "images/rhythm/illust/top.webp",
+   "pixel": "images/rhythm/pixel/top.webp"
+  },
+  {
+   "key": "latest",
+   "label": "最近在写",
+   "group": "首页",
+   "cand": 2,
+   "illust": "images/rhythm/illust/latest.webp",
+   "pixel": "images/rhythm/pixel/latest.webp"
+  },
+  {
+   "key": "recent-watch",
+   "label": "最近在看",
+   "group": "首页",
+   "cand": 31,
+   "illust": "images/rhythm/illust/recent-watch.webp",
+   "pixel": "images/rhythm/pixel/recent-watch.webp"
+  },
+  {
+   "key": "gallery-strip",
+   "label": "相册条带",
+   "group": "首页",
+   "cand": 32,
+   "illust": "images/rhythm/illust/gallery-strip.webp",
+   "pixel": "images/rhythm/pixel/gallery-strip.webp"
+  },
+  {
+   "key": "inserts",
+   "label": "插画页",
+   "group": "首页",
+   "cand": 27,
+   "illust": "images/rhythm/illust/inserts.webp",
+   "pixel": "images/rhythm/pixel/inserts.webp"
+  },
+  {
+   "key": "contents",
+   "label": "目次",
+   "group": "首页",
+   "cand": 25,
+   "illust": "images/rhythm/illust/contents.webp",
+   "pixel": "images/rhythm/pixel/contents.webp"
+  },
+  {
+   "key": "stats",
+   "label": "一册数据",
+   "group": "首页",
+   "cand": 24,
+   "illust": "images/rhythm/illust/stats.webp",
+   "pixel": "images/rhythm/pixel/stats.webp"
+  },
+  {
+   "key": "epilogue",
+   "label": "卷末四格",
+   "group": "首页",
+   "cand": 20,
+   "illust": "images/rhythm/illust/epilogue.webp",
+   "pixel": "images/rhythm/pixel/epilogue.webp"
+  },
+  {
+   "key": "moyu",
+   "label": "摸鱼附录",
+   "group": "首页",
+   "cand": 21,
+   "illust": "images/rhythm/illust/moyu.webp",
+   "pixel": "images/rhythm/pixel/moyu.webp"
+  },
+  {
+   "key": "novel",
+   "label": "读本",
+   "group": "附录",
+   "cand": 18,
+   "illust": "images/rhythm/illust/novel.webp",
+   "pixel": "images/rhythm/pixel/novel.webp"
+  },
+  {
+   "key": "gacha",
+   "label": "抽签",
+   "group": "附录",
+   "cand": 16,
+   "illust": "images/rhythm/illust/gacha.webp",
+   "pixel": "images/rhythm/pixel/gacha.webp"
+  },
+  {
+   "key": "quiz",
+   "label": "猜番",
+   "group": "附录",
+   "cand": 15,
+   "illust": "images/rhythm/illust/quiz.webp",
+   "pixel": "images/rhythm/pixel/quiz.webp"
+  },
+  {
+   "key": "chronicle-tab",
+   "label": "年表",
+   "group": "附录",
+   "cand": 14,
+   "illust": "images/rhythm/illust/chronicle-tab.webp",
+   "pixel": "images/rhythm/pixel/chronicle-tab.webp"
+  },
+  {
+   "key": "notes",
+   "label": "便条",
+   "group": "附录",
+   "cand": 26,
+   "illust": "images/rhythm/illust/notes.webp",
+   "pixel": "images/rhythm/pixel/notes.webp"
+  },
+  {
+   "key": "manga",
+   "label": "漫画",
+   "group": "附录",
+   "cand": 13,
+   "illust": "images/rhythm/illust/manga.webp",
+   "pixel": "images/rhythm/pixel/manga.webp"
+  },
+  {
+   "key": "anime",
+   "label": "动漫年表",
+   "group": "页面",
+   "cand": 6,
+   "illust": "images/rhythm/illust/anime.webp",
+   "pixel": "images/rhythm/pixel/anime.webp"
+  },
+  {
+   "key": "scores",
+   "label": "我的评分表",
+   "group": "页面",
+   "cand": 11,
+   "illust": "images/rhythm/illust/scores.webp",
+   "pixel": "images/rhythm/pixel/scores.webp"
+  },
+  {
+   "key": "posts",
+   "label": "全部文章",
+   "group": "页面",
+   "cand": 7,
+   "illust": "images/rhythm/illust/posts.webp",
+   "pixel": "images/rhythm/pixel/posts.webp"
+  },
+  {
+   "key": "favorites",
+   "label": "收藏",
+   "group": "页面",
+   "cand": 3,
+   "illust": "images/rhythm/illust/favorites.webp",
+   "pixel": "images/rhythm/pixel/favorites.webp"
+  },
+  {
+   "key": "gallery",
+   "label": "相册",
+   "group": "页面",
+   "cand": 8,
+   "illust": "images/rhythm/illust/gallery.webp",
+   "pixel": "images/rhythm/pixel/gallery.webp"
+  },
+  {
+   "key": "changelog",
+   "label": "更新日志",
+   "group": "页面",
+   "cand": 4,
+   "illust": "images/rhythm/illust/changelog.webp",
+   "pixel": "images/rhythm/pixel/changelog.webp"
+  },
+  {
+   "key": "about",
+   "label": "关于",
+   "group": "页面",
+   "cand": 9,
+   "illust": "images/rhythm/illust/about.webp",
+   "pixel": "images/rhythm/pixel/about.webp"
+  }
+ ]
+}
